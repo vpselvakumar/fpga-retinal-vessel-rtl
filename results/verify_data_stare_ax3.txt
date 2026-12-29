@@ -1,0 +1,75 @@
+image 01 tuned bit-exact vs model: OK 
+image 02 tuned bit-exact vs model: OK 
+image 03 tuned bit-exact vs model: OK 
+image 04 tuned bit-exact vs model: OK 
+image 05 tuned bit-exact vs model: OK 
+image 44 tuned bit-exact vs model: OK 
+image 77 tuned bit-exact vs model: OK 
+image 81 tuned bit-exact vs model: OK 
+image 82 tuned bit-exact vs model: OK 
+image 139 tuned bit-exact vs model: OK 
+image 162 tuned bit-exact vs model: OK 
+image 163 tuned bit-exact vs model: OK 
+image 235 tuned bit-exact vs model: OK 
+image 236 tuned bit-exact vs model: OK 
+image 239 tuned bit-exact vs model: OK 
+image 240 tuned bit-exact vs model: OK 
+image 255 tuned bit-exact vs model: OK 
+image 291 tuned bit-exact vs model: OK 
+image 319 tuned bit-exact vs model: OK 
+image 324 tuned bit-exact vs model: OK 
+
+======================================
+INDIVIDUAL IMAGE RESULTS (FPGA RTL, TUNED)
+======================================
+Image  Threshold (low)  Sensitivity  Specificity  Accuracy  Precision  F1 Score   Cycles
+   01           0.0096       0.6817       0.9275    0.9005     0.5361    0.6002 31195874
+   02           0.0036       0.6842       0.9210    0.8990     0.4694    0.5568 31575747
+   03           0.0029       0.7872       0.8998    0.8906     0.4126    0.5414 31594481
+   04           0.0063       0.6256       0.9662    0.9309     0.6819    0.6525 31598610
+   05           0.0033       0.7560       0.9472    0.9233     0.6710    0.7109 31626566
+   44           0.0056       0.8510       0.9520    0.9434     0.6211    0.7181 30396512
+   77           0.0074       0.7949       0.9554    0.9378     0.6873    0.7372 31126079
+   81           0.0050       0.7759       0.9618    0.9427     0.6991    0.7355 30656189
+   82           0.0030       0.8046       0.9577    0.9412     0.6974    0.7472 31114769
+  139           0.0027       0.8115       0.9493    0.9340     0.6655    0.7313 31634689
+  162           0.0035       0.8466       0.9579    0.9470     0.6868    0.7584 31168897
+  163           0.0055       0.8726       0.9656    0.9557     0.7502    0.8068 31176339
+  235           0.0048       0.7703       0.9633    0.9397     0.7460    0.7579 31117336
+  236           0.0048       0.7839       0.9592    0.9372     0.7337    0.7580 31080825
+  239           0.0067       0.7329       0.9685    0.9405     0.7577    0.7451 31072932
+  240           0.0138       0.6283       0.9739    0.9247     0.7996    0.7037 31182130
+  255           0.0074       0.7890       0.9743    0.9513     0.8131    0.8008 31074214
+  291           0.0056       0.7700       0.9616    0.9481     0.6041    0.6771 31118328
+  319           0.0029       0.7441       0.9523    0.9401     0.4928    0.5929 31193973
+  324           0.0029       0.6563       0.9370    0.9112     0.5125    0.5755 31157079
+
+======================================
+OVERALL PERFORMANCE - 20 IMAGES
+======================================
+                   Mean  Standard Deviation
+Threshold (low)  0.0054              0.0027
+Sensitivity      0.7583              0.0710
+Specificity      0.9526              0.0187
+Accuracy         0.9319              0.0183
+Precision        0.6519              0.1134
+F1 Score         0.6954              0.0811
+
+RTL (AX_MODE=3) vs bit-accurate model: ALL BIT-EXACT
+
+Per-stage latency (tuned):
+         Mean cycles  ms @ 100 MHz
+LOAD        423500.0         4.235
+NORM        423533.0         4.235
+ERODE       430442.0         4.304
+INIT        847037.0         8.470
+PEEL       6499795.0        64.998
+CLAHE      6832773.0        68.328
+FRANGI     4891848.0        48.918
+PCT        2372469.0        23.725
+HYST       4360093.0        43.601
+SMALL      3687858.0        36.879
+METRICS     423730.0         4.237
+TOTAL     31193078.0       311.931
+
+Saved: DRIVE_FPGA_Exp3.csv, DRIVE_FPGA_Exp3_Summary.csv, DRIVE_FPGA_Exp3_F1.png in data_stare

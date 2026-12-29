@@ -1,0 +1,12 @@
+==============================================
+ Experiment 3 - post-route results
+ part xc7a200tsbg484-1, image 128x128, AX_MODE 1, target 10.0 ns
+==============================================
+ Slice LUTs : 9995 / 133800 (7.47 %)
+ Registers  : 8173 / 267600 (3.05 %)
+ Block RAM  : 148.5 / 365 (40.68 %)
+ DSPs       : 98 / 740 (13.24 %)
+ WNS        : 0.182 ns
+ Fmax       : 101.9 MHz
+ Total power: 0.519 W (vectorless estimate)
+==============================================

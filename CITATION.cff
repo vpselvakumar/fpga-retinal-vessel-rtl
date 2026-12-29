@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this software release."
+title: "Bit-exact RTL implementation of a training-free retinal vessel segmentation pipeline"
+version: 1.0.0
+date-released: 2027-01-01
+license: MIT
+authors:
+  - family-names: Selvakumar
+    given-names: V.
+    affiliation: "Department of Electronics and Communication Engineering, Government College of Engineering, Tirunelveli, India"
+    email: selvakumar@gcetly.ac.in
+  - family-names: Akila
+    given-names: C.
+    affiliation: "Department of Computer Science and Engineering, Anna University Regional Campus, Tirunelveli, India"
+    email: akilavp@gmail.com
+keywords:
+  - FPGA
+  - Verilog
+  - retinal vessel segmentation
+  - Frangi filter
+  - approximate computing
