@@ -1,0 +1,45 @@
+# datasets and derived simulation inputs (never publish: dataset terms)
+data/
+data_*/
+*.mem
+*.npz
+*.ppm
+*.ppm.gz
+*.gif
+*.tif
+*.zip
+*.tar
+
+# Vivado / xsim generated files
+xsim.dir/
+.Xil/
+sim/
+vivado/
+*.jou
+*.log
+*.pb
+*.wdb
+*.str
+*.backup.*
+webtalk*
+vivado_proj*/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+
+# implementation run folders
+impl_*/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
